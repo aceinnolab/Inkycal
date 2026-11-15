@@ -57,6 +57,7 @@ nav:
       - Calendar: modules/calendar.md
       - Weather: modules/weather.md
       - Image: modules/image.md
+      - Bring!: modules/bring.md
       - Custom Modules: modules/custom.md
   - Development:
       - Architecture Overview: inkycal.md

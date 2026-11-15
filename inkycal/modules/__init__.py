@@ -3,6 +3,7 @@ from enum import Enum
 
 class InkycalModuleImporter(Enum):
     Agenda = "inkycal.modules.inkycal_agenda.Agenda"
+    Bring = "inkycal.modules.inkycal_bring.Bring"
     Calendar = "inkycal.modules.inkycal_calendar.Calendar"
     Feeds = "inkycal.modules.inkycal_feeds.Feeds"
     Inkyimage = "inkycal.modules.inkycal_image.Inkyimage"
