@@ -3452,4 +3452,4 @@ raspberry-pi = ["gpiozero", "lgpio", "spidev"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "94d9ca1decdc242d27394e1ffac8e0e081e2c766312f70222f30bf5bf3bc16c8"
+content-hash = "c7991ab9b767fc36ae8d68ec2f314966ad095bd74e8bb4270df8f29b84d5fd04"
