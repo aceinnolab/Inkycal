@@ -20,7 +20,10 @@ jobs:
   test-on-arm:
     name: Update OS
     if: github.event_name == 'workflow_dispatch' && (github.event.inputs.target_branch == 'main' || github.event.inputs.target_branch == 'dev')
-    runs-on: ubuntu-latest
+    # arm-runner-action@v2 expects the qemu-user-static package and binary
+    # layout used by Ubuntu 24.04. Ubuntu 26.04 made that package virtual and
+    # renamed the binaries, so keep this aligned with test-on-rpi.yml.
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
     permissions:
       contents: write
@@ -39,7 +42,7 @@ jobs:
           TINDIE_API_KEY: ${{ secrets.TINDIE_API_KEY }}
           TINDIE_USERNAME: ${{ secrets.TINDIE_USERNAME }}
         with:
-          # Set the base_image to the desired Raspberry Pi OS version - current version: Nov 2025 (Trixie)
+          # Raspberry Pi OS Lite, 32-bit Trixie (June 2026).
           base_image: https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2026-06-19/2026-06-18-raspios-trixie-armhf-lite.img.xz
           image_additional_mb: 3072 # enlarge free space to 3 GB
           optimize_image: true
