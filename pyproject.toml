@@ -17,16 +17,16 @@ dependencies = [
   "requests~=2.34.2",
   "tzlocal~=5.4.5",
   "numpy~=2.5.5",
-  "icalendar~=7.3.0",
+  "icalendar~=7.3.2",
   "python-dateutil~=2.9.0",
   "feedparser~=6.0.14",
   "xkcd~=2.4.2",
   "yfinance~=1.8.0",
-  "certifi>=2026.10.23",
+  "certifi>=2026.11.20",
   "todoist-api-python~=4.0.1",
   "recurring-ical-events~=3.8.2",
   "matplotlib~=3.11.2",
-  "selenium~=4.53.0",
+  "selenium~=4.54.0",
   "segno~=1.6.6",
 ]
 
@@ -46,7 +46,7 @@ dev = [
   "twine~=7.0.0",
   # Keep docs on MkDocs 1.x until an explicit MkDocs 2 migration is planned.
   "mkdocs>=1.6.1,<2",
-  "mkdocs-material>=9.8.1,<10",
+  "mkdocs-material>=9.8.2,<10",
   "mkdocstrings[python]>=1.0.8,<2",
 ]
 raspberry-pi = [

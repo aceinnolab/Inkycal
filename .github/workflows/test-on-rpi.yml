@@ -24,10 +24,13 @@ jobs:
     if: >-
       (github.event_name == 'push' && github.ref_name == 'main') ||
       (github.event_name == 'workflow_dispatch' && (github.event.inputs.target_branch == 'main' || github.event.inputs.target_branch == 'dev'))
-    runs-on: ubuntu-latest
+    # arm-runner-action@v2 expects the qemu-user-static package and binary
+    # layout used by Ubuntu 24.04. Ubuntu 26.04 made that package virtual and
+    # renamed the binaries, so pin the host until the action publishes support.
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     permissions:
-      contents: write
+      contents: read
 
     steps:
       - name: Build Raspberry Pi OS

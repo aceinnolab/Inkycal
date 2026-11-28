@@ -636,7 +636,7 @@ def _run_display_action(display_action: str, display_model: str, sudo_password: 
             return ActionOutcome(f"Display action failed: could not stop service ({err or out or 'unknown error'}).")
 
     mapped_action = DISPLAY_ACTIONS[display_action]
-    timeout = 60 if mapped_action in {"demo", "clear"} else 600
+    timeout = 180 if mapped_action in {"demo", "clear"} else 600
     command = [PYTHON_BIN, "-c", DISPLAY_TASK_RUNNER, mapped_action, display_model, DEMO_IMAGE_URL]
 
     try:
