@@ -26,6 +26,7 @@ The following people have volunteered to test the beta release (pre-release). Th
 | **efredericks** | [Erik Fredericks](https://github.com/efredericks) | for adding Jokes module |
 | **worstface** | [worstface](https://github.com/worstface)| for adding Stocks module |
   **mrbwburns** | [mrbwburns](https://github.com/mrbwburns) | for adding fullscreen weather module | 
+| **jcolladosp** | [jcolladosp](https://github.com/jcolladosp) | for adding Bring! shopping list module |
 
 ## Special help
 | username | Name | Contribution details |
