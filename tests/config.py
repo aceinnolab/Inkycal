@@ -27,6 +27,11 @@ class Config:
     # inkycal_todoist_test
     TODOIST_API_KEY = get("TODOIST_API_KEY")
 
+    # inkycal_bring_test
+    BRING_EMAIL = get("BRING_EMAIL")
+    BRING_PASSWORD = get("BRING_PASSWORD")
+    BRING_LIST_NAME = get("BRING_LIST_NAME")
+
     TEMP_PATH = f"{basedir}/temp"
 
     TEST_SETTINGS_PATH = f"{basedir}/settings.json"

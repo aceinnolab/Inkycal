@@ -13,6 +13,7 @@ The runtime then combines all modules and sends the final frame to the display d
 | Module | Purpose | Source class |
 |---|---|---|
 | Agenda | Upcoming events list from ICS | `inkycal.modules.inkycal_agenda.Agenda` |
+| Bring | Bring! shopping list as tiles | `inkycal.modules.inkycal_bring.Bring` |
 | Calendar | Month view + optional event list | `inkycal.modules.inkycal_calendar.Calendar` |
 | Feeds | RSS/Atom headlines | `inkycal.modules.inkycal_feeds.Feeds` |
 | Fullweather | Extended weather layout | `inkycal.modules.inkycal_fullweather.Fullweather` |
@@ -52,6 +53,7 @@ Each module entry in `settings.json` uses this structure:
 - `modules/calendar.md`
 - `modules/weather.md`
 - `modules/image.md`
+- `modules/bring.md`
 - `modules/custom.md`
 
 ## Notes
