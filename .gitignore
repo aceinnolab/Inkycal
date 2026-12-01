@@ -4,6 +4,7 @@
 # temp files
 */__pycache__/*
 *.pyc
+.DS_Store
 
 # database
 *.db

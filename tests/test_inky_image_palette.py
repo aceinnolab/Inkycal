@@ -13,10 +13,10 @@ class TestImageToPalette(unittest.TestCase):
 
         im_black, im_colour = image_to_palette(gradient, "16gray", dither=False)
 
-        unique_black_values = {pixel[0] for pixel in im_black.getdata()}
+        unique_black_values = {pixel[0] for pixel in im_black.get_flattened_data()}
         self.assertGreater(len(unique_black_values), 2)
         self.assertLessEqual(len(unique_black_values), 16)
-        self.assertEqual(set(im_colour.getdata()), {(255, 255, 255)})
+        self.assertEqual(set(im_colour.get_flattened_data()), {(255, 255, 255)})
 
     def test_gray16_alias_maps_to_16gray(self):
         gradient = Image.new("RGB", (64, 1))
@@ -26,8 +26,14 @@ class TestImageToPalette(unittest.TestCase):
         im_black_alias, im_colour_alias = image_to_palette(gradient, "gray16", dither=False)
         im_black_primary, im_colour_primary = image_to_palette(gradient, "16gray", dither=False)
 
-        self.assertEqual(list(im_black_alias.getdata()), list(im_black_primary.getdata()))
-        self.assertEqual(list(im_colour_alias.getdata()), list(im_colour_primary.getdata()))
+        self.assertEqual(
+            list(im_black_alias.get_flattened_data()),
+            list(im_black_primary.get_flattened_data()),
+        )
+        self.assertEqual(
+            list(im_colour_alias.get_flattened_data()),
+            list(im_colour_primary.get_flattened_data()),
+        )
 
 
 if __name__ == "__main__":

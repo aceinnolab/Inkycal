@@ -5,6 +5,8 @@ python3-setuptools
 zlib1g-dev
 libjpeg-dev
 libffi-dev
+libxml2-dev
+libxslt1-dev
 libopenblas-dev
 libopenjp2-7
 chromium

@@ -180,7 +180,7 @@ class Bring(InkycalModule):
             from bring_api.exceptions import BringAuthException
         except ImportError as e:
             raise Exception(
-                "The Bring! module requires the bring-api package (python 3.11+). "
+                "The Bring! module requires the bring-api package. "
                 "Install it with: pip install bring-api") from e
 
         timeout = aiohttp.ClientTimeout(total=REQUEST_TIMEOUT)
@@ -332,7 +332,7 @@ class Bring(InkycalModule):
             scale = min(box_width / icon.width, box_height / icon.height)
             icon = icon.resize(
                 (max(1, int(icon.width * scale)), max(1, int(icon.height * scale))),
-                Image.LANCZOS)
+                Image.Resampling.LANCZOS)
             # boost thin outlines, they would vanish on the e-paper otherwise
             icon = icon.point(lambda value: 255 if value > 70 else 0)
             x = (width - icon.width) // 2
