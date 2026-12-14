@@ -981,14 +981,14 @@ zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
 name = "icalendar"
-version = "7.3.2"
+version = "7.3.3"
 description = "RFC 5545 compatible parser and generator of iCalendar files"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "icalendar-7.3.2-py3-none-any.whl", hash = "sha256:f95ce4ff8f41d8ad9ca253a676ef40c672abd3774458d197c215055a0d805cc4"},
-    {file = "icalendar-7.3.2.tar.gz", hash = "sha256:f15380927aed4318860e001c03b543c48578c73aec46e2d384c5d0802082b808"},
+    {file = "icalendar-7.3.3-py3-none-any.whl", hash = "sha256:8bc797aab033668a20228951b8106f01cdc5f4ceb44f48df9f3a303c5ad4a278"},
+    {file = "icalendar-7.3.3.tar.gz", hash = "sha256:816a74360ad679c93d2c1db00a44d30cef490f4c3d8d62e4d0e40bd5d1cd5082"},
 ]
 
 [package.dependencies]
@@ -3452,4 +3452,4 @@ raspberry-pi = ["gpiozero", "lgpio", "spidev"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "c7991ab9b767fc36ae8d68ec2f314966ad095bd74e8bb4270df8f29b84d5fd04"
+content-hash = "53481d00052f0116aef6e6134c76a0558e1d9f7d4e77365ee2d131d79cecfafa"
